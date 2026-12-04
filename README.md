@@ -12,7 +12,7 @@
 Não precisa instalar nada nem compilar.
 
 - **Local:** abra o `index.html` no navegador (Chrome, Edge ou Firefox).
-- **Publicado:** ative o GitHub Pages (Settings → Pages → *Deploy from a branch* → branch → `/root`). Também funciona arrastando a pasta para o Netlify ou com `vercel` na raiz.
+- **Publicado:** ative o GitHub Pages (Settings → Pages → *Deploy from a branch* → `main` → `/ (root)`). Também funciona arrastando a pasta para o Netlify (app.netlify.com/drop) ou com `vercel` na raiz.
 
 **Contas de demonstração** (também têm botão de acesso rápido na tela de login):
 
@@ -74,14 +74,14 @@ js/app.js                roteador, proteção de rotas, configurações
 
 ## 🎬 Roteiro de demonstração (8–10 min)
 
-Veja [`docs/PITCH.md`](docs/PITCH.md). Resumo do fluxo ponta a ponta:
+Roteiro completo, com as falas de cada integrante, tempos, plano B e perguntas da banca: [`docs/ROTEIRO-APRESENTACAO.md`](docs/ROTEIRO-APRESENTACAO.md). Versão resumida em tabela: [`docs/PITCH.md`](docs/PITCH.md). Fluxo ponta a ponta:
 1. Home → plano Growth → formulário com consentimento → lead criado.
 2. Login como operador → **CRM-IA**: KPIs, insight preditivo, simulador, lead → explicação do score → aplicar ação → avançar estágio.
 3. “Gerar copy para esse público” → **Copy**: gatilhos e oferta → Gerar prompt → Criar → variação B → Criar mídia.
 4. **Mídia**: vídeo 9:16, 15 s, fundo de funil, Runway (mock) → Criar → Usar em campanha.
 5. **Gestor**: campanha pré-preenchida → criar → enviada para a Auditoria.
 6. **Auditoria**: varredura → selo verde → aceite. Abrir “Pele perfeita garantida” → selo vermelho → readequar com IA → selo verde.
-7. Voltar ao **Gestor** → tentar ativar “Volta às aulas Speak Up” (bloqueada) → ativar a nova campanha → métricas ao vivo.
+7. Voltar ao **Gestor** → tentar ativar “Rodízio de Domingo” (bloqueada, sem auditoria) → ativar a nova campanha → métricas ao vivo.
 
 ---
 

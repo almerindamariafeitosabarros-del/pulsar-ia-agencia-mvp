@@ -1,6 +1,8 @@
 # 🎤 Pitch Pulsar IA: roteiro de 8 a 10 minutos
 
 **Divisão:** A = integrante 1 · B = integrante 2 (cada um fala ~50%).
+> Roteiro completo, com as falas: [`ROTEIRO-APRESENTACAO.md`](ROTEIRO-APRESENTACAO.md).
+
 **Antes de começar:** abra o site, clique em ⚙ e depois em **Resetar dados demo**, e saia da conta.
 
 | Tempo | Quem | Tela | Fala / ação |
@@ -13,7 +15,7 @@
 | 5:30–6:30 | A | Mídia & Vídeo | Vídeo, 9:16, 15 s, **fundo de funil**, Runway (mock) → **Criar**: mostrar o payload real da API e o vídeo em 4 cenas. Trocar para imagem 1:1 topo. → **Usar em campanha**. |
 | 6:30–7:30 | A | Gestor de Ads | Formulário pré-preenchido com copy e criativo; segmentação e privacidade → criar. Mostrar as credenciais das redes e conectar o TikTok. |
 | 7:30–9:00 | B | Auditoria | Varredura → **selo verde** → assinar o **termo de aceite** (protocolo). Abrir “Pele perfeita garantida” → **selo vermelho**: dados de saúde, raio de 0,5 km (stalking), “sabemos que você…”, “100% garantido” → **Readequar com IA** → selo verde. |
-| 9:00–9:40 | B | Gestor | Tentar ativar “Volta às aulas Speak Up” → **bloqueada (ECA Digital)**. Ativar a nova campanha → “Veiculando” e métricas ao vivo. |
+| 9:00–9:40 | B | Gestor | Tentar ativar “Rodízio de Domingo” → **bloqueada (sem auditoria)**. Ativar a nova campanha → “Veiculando” e métricas ao vivo. |
 | 9:40–10:00 | A+B | Home | Fechamento: 6 módulos integrados, IA real no CRM, compliance como diferencial. Próximos passos: APIs reais (Meta Marketing API, Imagen) e backend (Supabase). |
 
 ## Perguntas prováveis
