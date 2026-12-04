@@ -101,8 +101,9 @@
         try { const t = await P.gemini.generate('Responda apenas: OK'); r.innerHTML = '<span class="up">✓ Conectado: ' + esc(t.slice(0, 40)) + '</span>'; }
         catch (e) { r.innerHTML = '<span class="down">✕ ' + esc(e.message) + '</span>'; }
       };
-      el.querySelector('#st-reset').onclick = () => {
-        if (!confirm('Restaurar todos os dados de demonstração?')) return;
+      el.querySelector('#st-reset').onclick = (ev) => {
+        const b = ev.currentTarget;
+        if (!b.dataset.sure) { b.dataset.sure = '1'; b.textContent = 'Clique de novo para confirmar'; return; }
         P.store.reset(); P.model.train(P.store.s.leads); P.model.computeMean(P.store.s.leads); seedAudits();
         close(); P.ui.toast('Dados de demonstração restaurados.', 'success'); route();
       };

@@ -1,5 +1,14 @@
 /* Estado global + persistência leve em LocalStorage */
 (function () {
+  // Armazenamento seguro: usa LocalStorage e cai para memória se o navegador bloquear
+  const mem = {};
+  let ls = null;
+  try { ls = window.localStorage; const k = '__pulsar_test'; ls.setItem(k, '1'); ls.removeItem(k); } catch (e) { ls = null; }
+  const localStorage = {
+    getItem: (k) => { try { return ls ? ls.getItem(k) : (k in mem ? mem[k] : null); } catch (e) { return k in mem ? mem[k] : null; } },
+    setItem: (k, v) => { mem[k] = String(v); if (ls) ls.setItem(k, v); },
+    removeItem: (k) => { delete mem[k]; try { if (ls) ls.removeItem(k); } catch (e) { } }
+  };
   const KEY = 'pulsar-ia-state-v3';
   const SKEY = 'pulsar-ia-session';
   let state = null;
@@ -39,7 +48,7 @@
       const u = P.USERS.find(x => x.email.toLowerCase() === String(email).trim().toLowerCase() && x.senha === senha);
       if (!u) return null;
       const s = { email: u.email, nome: u.nome, papel: u.papel, exp: Date.now() + 8 * 3600000, token: Math.random().toString(36).slice(2) };
-      localStorage.setItem(SKEY, JSON.stringify(s));
+      try { localStorage.setItem(SKEY, JSON.stringify(s)); } catch (e) { }
       this.log(`Login de ${u.nome} (${u.papel}).`);
       this.save();
       return s;
