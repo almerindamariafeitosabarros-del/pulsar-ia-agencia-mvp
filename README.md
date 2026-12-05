@@ -89,12 +89,10 @@ Roteiro completo, com as falas de cada integrante, tempos, plano B e perguntas d
 
 ## 👥 Equipe
 
-| Integrante | Papel no projeto |
-|---|---|
-| **Almerinda Barros** | Módulo 1 (Home & Catálogo) e Login: proposta de valor, planos, captura de leads com LGPD e UI/UX |
-| **João Henrique** | Módulo 2 (CRM-IA): dashboard, modelo preditivo, simulador e fluxo de decisão |
-| **Pedro Henrique** | Módulos 3 e 4 (Copy & Story e Mídia & Vídeo): gerador de copy, prompts, integração Gemini e criativos |
-| **José Mauricio Paraíba** | Módulos 5 e 6 (Gestor de Ads e Auditoria): campanhas, credenciais das redes, regras LGPD/ECA Digital e pareceres |
+- Almerinda Barros
+- João Henrique
+- Pedro Henrique
+- José Mauricio Paraíba
 
 ## ⚠️ Observações
 
