@@ -87,14 +87,14 @@ Roteiro completo, com as falas de cada integrante, tempos, plano B e perguntas d
 
 ---
 
-## 👥 Equipe (dupla)
+## 👥 Equipe
 
-| Integrante | Papel |
+| Integrante | Papel no projeto |
 |---|---|
-| _Nome do integrante 1_ | Front-end, Home/Catálogo, Login, Mídia & Vídeo, Gestor de Ads, UI/UX |
-| _Nome do integrante 2_ | CRM-IA e modelo preditivo, Copy & Story (prompt e Gemini), Auditoria & Compliance, pitch |
-
-> Preencha com os nomes reais e ajuste a divisão de tarefas da dupla.
+| **Almerinda Barros** | Módulo 1 (Home & Catálogo) e Login: proposta de valor, planos, captura de leads com LGPD e UI/UX |
+| **João Henrique** | Módulo 2 (CRM-IA): dashboard, modelo preditivo, simulador e fluxo de decisão |
+| **Pedro Henrique** | Módulos 3 e 4 (Copy & Story e Mídia & Vídeo): gerador de copy, prompts, integração Gemini e criativos |
+| **José Mauricio Paraíba** | Módulos 5 e 6 (Gestor de Ads e Auditoria): campanhas, credenciais das redes, regras LGPD/ECA Digital e pareceres |
 
 ## ⚠️ Observações
 
