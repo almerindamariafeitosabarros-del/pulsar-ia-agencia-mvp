@@ -45,7 +45,7 @@
       return null;
     },
     login(email, senha) {
-      const u = P.USERS.find(x => x.email.toLowerCase() === String(email).trim().toLowerCase() && x.senha === senha);
+      const u = P.USERS.find(x => x.email.toLowerCase() === String(email).trim().toLowerCase() && x.senha === String(senha).trim().toLowerCase());
       if (!u) return null;
       const s = { email: u.email, nome: u.nome, papel: u.papel, exp: Date.now() + 8 * 3600000, token: Math.random().toString(36).slice(2) };
       try { localStorage.setItem(SKEY, JSON.stringify(s)); } catch (e) { }

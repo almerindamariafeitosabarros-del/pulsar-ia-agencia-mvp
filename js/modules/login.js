@@ -22,11 +22,11 @@
         <div class="login-form">
           <div class="card">
             <h2>Entrar</h2>
-            <p class="sub">Use uma das contas de demonstração abaixo.</p>
+            <p class="sub">Os dados de demonstração já estão preenchidos: é só clicar em <b>Entrar</b>.</p>
             <form id="login-form" autocomplete="on">
-              <div class="field"><label for="lg-email">E-mail</label><input id="lg-email" type="email" required placeholder="voce@empresa.com" autocomplete="username" /></div>
-              <div class="field"><label for="lg-pass">Senha</label><input id="lg-pass" type="password" required placeholder="••••••••" autocomplete="current-password" /></div>
-              <div id="lg-err" class="badge b-red hidden mb">E-mail ou senha inválidos.</div>
+              <div class="field"><label for="lg-email">E-mail</label><input id="lg-email" type="email" value="operador@pulsar.ia" placeholder="voce@empresa.com" autocomplete="username" autocapitalize="none" spellcheck="false" /></div>
+              <div class="field"><label for="lg-pass">Senha</label><input id="lg-pass" type="password" value="pulsar123" placeholder="Digite a senha" autocomplete="current-password" autocapitalize="none" /></div>
+              <div id="lg-err" class="badge b-red hidden mb" style="white-space:normal">E-mail ou senha inválidos.</div>
               <button class="btn btn-primary btn-block" type="submit">Entrar na plataforma</button>
             </form>
             <div class="demo-accounts">
@@ -39,8 +39,10 @@
         </div>
       </div>`;
       const doLogin = (email, pass) => {
+        const err = $('#lg-err');
+        if (!String(email).trim() || !String(pass).trim()) { err.textContent = 'Preencha o e-mail e a senha, ou use um dos botões de acesso rápido abaixo.'; err.classList.remove('hidden'); return; }
         const s = P.store.login(email, pass);
-        if (!s) { $('#lg-err').classList.remove('hidden'); return; }
+        if (!s) { err.textContent = 'E-mail ou senha inválidos. Use operador@pulsar.ia / pulsar123 (tudo em minúsculas).'; err.classList.remove('hidden'); return; }
         P.ui.toast(`Bem-vindo(a), <b>${esc(s.nome)}</b>!`, 'success');
         location.hash = '#/' + next;
       };
