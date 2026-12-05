@@ -9,6 +9,8 @@
 
 ## 🚀 Como rodar
 
+**🌐 Site publicado:** https://pulsar-ia.netlify.app
+
 Não precisa instalar nada nem compilar.
 
 - **Local:** abra o `index.html` no navegador (Chrome, Edge ou Firefox).
